@@ -576,7 +576,8 @@ about:config
 ```conf
 privacy.fingerprintingProtection: true
 privacy.resistFingerprinting: true
-privacy.resistFingerprinting.exemptedDomains: `*.example.invalid, *.roll20.net`
+privacy.resistFingerprinting.exemptedDomains: *.example.invalid, *.roll20.net, online.vmi.at, *.itch.io, *.itch.zone
+privacy.resistFingerprinting.letterboxing: false
 ```
 
 </details>
