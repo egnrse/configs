@@ -167,6 +167,12 @@ if skip "link/copy ~/.config stuff"; then
 	askForLink egnrseTheme.css egnrseTheme.css egnrseTheme.conf xdg-terminals.list
 	# egnrseTheme.sh ?
 	
+	# files from the other folder
+	linkName="ssh-tunnel.env"
+	if skip "link $linkName"; then
+		ln -s ${origin}other/$linkName ${config}
+	fi
+	
 	# cp mimeapps.list
 	if [ $(skip "copy mimeapps.list") ]; then
 		cp -r --update ${config}mimeapps.list ${backup}
